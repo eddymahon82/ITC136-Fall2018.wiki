@@ -1,0 +1,9 @@
+Below is information on how to use this script to get information on your user.
+
+1) Copy file to your user directory
+**wget https://raw.githubusercontent.com/eddymahon82/ITC136-Fall2018/master/whereami.sh** _(raw path address)_
+
+2) To run the file 
+bash whereami.sh 
+
+Link to the file [whereami.sh](https://github.com/sunshinejen/itc-136/blob/master/whereami.sh)
